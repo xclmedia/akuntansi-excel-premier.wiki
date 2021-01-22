@@ -1,0 +1,2 @@
+, software akuntansi berbasis Excel digunakan untuk menyusun laporan keuangan perusahaan dagang!
+[Akuntansi Excel Premier Dagang](https://www.xclmedia.com/wp-content/uploads/2019/11/akuntansi-excel-premier-dagang-info.png)
